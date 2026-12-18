@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{9576DAFD-0ADD-41A8-9897-C72F150AF6BB}" version="15.0">
+	<children>
+		<child name="CriarPedido" key="{4E02570A-F0FF-4903-9F95-43759E1D7E15}" path="CriarPedido.tcKDTest" />
+		<child name="CriarPedido_DDT" key="{DCB55657-3259-43DB-9EAA-2145FB94946B}" path="CriarPedido_DDT.tcKDTest" />
+	</children>
+</Root>

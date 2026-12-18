@@ -1,0 +1,11 @@
+# Logs de execução (são resultado, não código)
+Log/
+*.tcLogs
+
+# Configurações locais de cada máquina/usuário
+*.tcLS
+*.tcCFGExtender
+
+# Backups
+*.bak
+*.~*

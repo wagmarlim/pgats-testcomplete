@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{B9D9273E-7266-43E0-BF02-97F168593604}" version="15.0">
+	<TestData Description="" Key="{D431495D-47E1-497E-A3B1-DA2E8FC2EDFF}" Type="{79147B28-EE20-4294-B773-1D3787FBF37B}">
+		<Data>
+			<Extenders>
+				<NodeBitmaps>
+					<Bitmap Name="Aliases.Orders" Data="61717A697000000001000000361000007801ED56CB0D803008AD1B38824727E800DEDD89D1BA19C213A36D3C79C0CB7BC9EB8736A52540D9F63A17A05ABB1A97E084914D62DD46042DD0594044349BD705A4144DA7BDF7A95F1381B7523FED1F0EE8FE9009FA9FE51BC61FE38FF1070B30FF30FFB6D6348B6FFF0F649975E090FF1103A1DF1223EAD1CFBD9A3FE14FBF7B3FDF45A8B1FDFC413F167D4302CFBB940E2ECB62A798935F2D700094099124" />
+					<Bitmap Name="Aliases.Orders.dlgConfirmation" Data="61717A697000000001000000360400007801C591CD4B024118C69FA03FA03FA163C7E8E0A14BD42528A2637436BC4404753028A420F42044501991111925E42582923A4474F250418720A8285A5357F37B77DD8F59B7D955635D45EAE40CCF30C3F0FCE699F71D1AB375C21836BAF6507555D5816EBAA3A37A5F3954560DED9FE1C006A6466CFF9239B5EE57B81C94620672210D39978294652165E290D2319412EF109867706F8FE05E1E8C77AC7E22145A32C4148352EC15FCC753737F89430323FF4DB324698E8491A3C6D0FF6A7D5F1579902A83F0799A250B45FF4B1386D57F75E4832A8B50250144E70845B46258FD37213FCA44FE1B83D6D5EA8F9C1DA2AC92168CFADE58FD771741689AD6C030D7C4DC5FAB3F79E2852E36E801BBBF88F8F62C626B767CB927C0B846C13807F139DFFFAB88BDB7AEFEBA57BB0D40BDF6835CFAA09CAF433EF5420AAD420CBA200416C0EFCD81DF994671CB817B475F83BF962179EC067BB08CC4AE13F1CD994A0ECF24A22BE3882E0DD32C03460E73FFDBB9FF01EBA33263" />
+					<Bitmap Name="Aliases.Orders.MainForm" Data="61717A697000000001000000361000007801ED577B4C535718DFFEDA62A6D0172D609CF13D1FD369E2B2C46C6E59D4C5986C513398660A3EE66B4E64D1A0A0642841C44DA78BD159410AC8C3FAA03C4AB4C8BAA288E5555E43286DB1D50EFAA4D0077DFC76EE8D2D3105E66282FBC393FCEE39F73BDFF7FDCEF9CE39DFBDE7B3354B43DFA0CB52F29C4330F519DEA45BE4E5593F6905CAD1158CBACB5F73F02AF0D32A8682E2CD8CE2227FE782714566342F30E7BC6D7330DE859AAF3FE6AFF95FC7FF55EF3F9F7B00FAF235288CFB0415C95FA0F75E0A7CEEC1318735A86B84B9290B3A5936B4D26CF45409F0582A80529A0797CD48DBDAED762895CA203F41FBDFE78149BA197C920FB2A23890EC67C150B10220F2918A4D538DF65FA742C57F0759D11C146FE1E1662C0F059B7838BF2E0CE284C5705AF5E8ECEC8448240A7211C44F34ECCA5C146C61E132E1AFF88109E58550D8BBAF06D9520255C17A3CC9E5A2741F9BE88741F43D1B253B7990254D027F031782CD5C28B26346B4A58423F10F19E4A8485A842B1BD828DDCB40CBCF4C98EEAE0BF2E132ABA0E42F42CF150E72BE0DA3D170928DDAE30BA1B9CC46C1362E72492CAA9266C0D4250BB21F8DDF6353A3E1D27AE46E6243F81D138A9313A1BF36133EEFD0733EACED85D0E6BF0F793A17855B3910EEE0A0EB6224948531B03C3C0A49020BC25DE1288B9F822EE1F6E76CFD2F23CDDFE7B143773B1E05B12CE4C7B008FF04687322E136B7F8CDE8DA589302BD703E2487B8B8B99B83BB893C74F3A7E16F591A868C8D683A3B17A571E1345A2F2CC3C093E6E7ECA99791F829B9AD8D8FB27DE128DACA84ECC844E804640FA88AA8AE40E9ABDA8EA745EFA17C3F0765711CD4674C86463007B68E22B8FB55D0DDD947621041A3FEF4123C9565046CFD8DD1F85DBD357898BE0837763020DAC3802E270CFD0DC97E33721C9C3048D6A2933F03770E72683CFA7D3A9E142D80ABAF0EDE212BFA1519A84D8D447572246AD366A1A738161E8739E0836A8CC6EF751AA12EFC92E6BEB58B81E673D360A88C0ED87A0654644F7E85E6B353213DC2A6A1CD9B0753F907F0BA4CB49EADF9149499B3214F9D4C43733D1A36B524E0836A8CC64FF5996B8FA33281AC1F390354AD2F59417C5BA82EB80D3530DE594D621E819A636CD4A593FEEB8B3150BD9AEEA71E831D7CE86F2C41FD8908D4A545A2337B154CF5A7492EF10574C6E277F5D6A2F19779A8D81F0A715C283AB23FC560771E6DEBD414407BED23DC4B61D350901CD457B20CF69684806F87FA167A4B96A3ED0C13F569116839B710C607A9F0DAB5019DB1F8E1754357F20D24074271FBC7104893A7A04FB60D1E672FFA9B8E417176262487D9349ACFCD8241BC12AE9EE13CE5EA93A3B77C25BACE4F40038901057DD561B88DF75E8C9F68397ACAF030750AEE1E0C41E58110B45DF91886A623D08BD7A2F2683844F12C1AEDE7E7C2F2E74678ACC367CCEB34A14FBC0ADD97DE8222230C8D648DD43736C2A111826C507A0C63CE9FD2F0B9F1B8380AD24393F04702894122131DF9F371FFC44C14ED61A370370BC5F15C745C5A0C7B6B62C02FED9C3C4CD218A8497E6C3B1382A6741EFEBAF8215943215983C7B4CABFF2132DB7E5111467A6A39AE47459E224B2DF78C8898D4426C94D59E43B5199F42EB4255118D28BFDB481DAA111417B751ADA7F7B9BE431F22D38C983B525131E4BD30BF3538A8EA7D5E4ACCDC683141634C56BA12ADD00E1DEE910C486A1EDE27238D53924273802BCC30D1FACF244A83299683EC5463319834EBC071EB39CE473E798E76FD8C7B316D98F5EF22F40E567EA3FC1E7B66168D0426476A2307CA682EC88C06D6E85A5550063031FD68E5BF0B90C64AD1CFF8D7F24C72F297B91F57F498A31CD5FF3FF7FEE3FD4FD93BA838D27284EEAFE77F873C67DFF3D70BC6B72F797FF0315C2CB6E" />
+					<Bitmap Name="Aliases.Orders.OrderForm" Data="61717A697000000001000000361000007801ED577B4C535718DFFEDA62A6D0172D609CF13D1FD369E2B2C46C6E59D4C5986C513398660A3EE66B4E64D1A0A0642841C44DA78BD159410AC8C3FAA03C4AB4C8BAA288E5555E43286DB1D50EFAA4D0077DFC76EE8D2D3105E66282FBC393FCEE39F73BDFF7FDCEF9CE39DFBDE7B3354B43DFA0CB52F29C4330F519DEA45BE4E5593F6905CAD1158CBACB5F73F02AF0D32A8682E2CD8CE2227FE782714566342F30E7BC6D7330DE859AAF3FE6AFF95FC7FF55EF3F9F7B00FAF235288CFB0415C95FA0F75E0A7CEEC1318735A86B84B9290B3A5936B4D26CF45409F0582A80529A0797CD48DBDAED762895CA203F41FBDFE78149BA197C920FB2A23890EC67C150B10220F2918A4D538DF65FA742C57F0759D11C146FE1E1662C0F059B7838BF2E0CE284C5705AF5E8ECEC8448240A7211C44F34ECCA5C146C61E132E1AFF88109E58550D8BBAF06D9520255C17A3CC9E5A2741F9BE88741F43D1B253B7990254D027F031782CD5C28B26346B4A58423F10F19E4A8485A842B1BD828DDCB40CBCF4C98EEAE0BF2E132ABA0E42F42CF150E72BE0DA3D170928DDAE30BA1B9CC46C1362E72492CAA9266C0D4250BB21F8DDF6353A3E1D27AE46E6243F81D138A9313A1BF36133EEFD0733EACED85D0E6BF0F793A17855B3910EEE0A0EB6224948531B03C3C0A49020BC25DE1288B9F822EE1F6E76CFD2F23CDDFE7B143773B1E05B12CE4C7B008FF04687322E136B7F8CDE8DA589302BD703E2487B8B8B99B83BB893C74F3A7E16F591A868C8D683A3B17A571E1345A2F2CC3C093E6E7ECA99791F829B9AD8D8FB27DE128DACA84ECC844E804640FA88AA8AE40E9ABDA8EA745EFA17C3F0765711CD4674C86463007B68E22B8FB55D0DDD947621041A3FEF4123C9565046CFD8DD1F85DBD357898BE0837763020DAC3802E270CFD0DC97E33721C9C3048D6A2933F03770E72683CFA7D3A9E142D80ABAF0EDE212BFA1519A84D8D447572246AD366A1A738161E8739E0836A8CC6EF751AA12EFC92E6BEB58B81E673D360A88C0ED87A0654644F7E85E6B353213DC2A6A1CD9B0753F907F0BA4CB49EADF9149499B3214F9D4C43733D1A36B524E0836A8CC64FF5996B8FA33281AC1F390354AD2F59417C5BA82EB80D3530DE594D621E819A636CD4A593FEEB8B3150BD9AEEA71E831D7CE86F2C41FD8908D4A545A2337B154CF5A7492EF10574C6E277F5D6A2F19779A8D81F0A715C283AB23FC560771E6DEBD414407BED23DC4B61D350901CD457B20CF69684806F87FA167A4B96A3ED0C13F569116839B710C607A9F0DAB5019DB1F8E1754357F20D24074271FBC7104893A7A04FB60D1E672FFA9B8E417176262487D9349ACFCD8241BC12AE9EE13CE5EA93A3B77C25BACE4F40038901057DD561B88DF75E8C9F68397ACAF030750AEE1E0C41E58110B45DF91886A623D08BD7A2F2683844F12C1AEDE7E7C2F2E74678ACC367CCEB34A14FBC0ADD97DE8222230C8D648DD43736C2A111826C507A0C63CE9FD2F0B9F1B8380AD24393F04702894122131DF9F371FFC44C14ED61A370370BC5F15C745C5A0C7B6B62C02FED9C3C4CD218A8497E6C3B1382A6741EFEBAF8215943215983C7B4CABFF2132DB7E5111467A6A39AE47459E224B2DF78C8898D4426C94D59E43B5199F42EB4255118D28BFDB481DAA111417B751ADA7F7B9BE431F22D38C983B525131E4BD30BF3538A8EA7D5E4ACCDC683141634C56BA12ADD00E1DEE910C486A1EDE27238D53924273802BCC30D1FACF244A83299683EC5463319834EBC071EB39CE473E798E76FD8C7B316D98F5EF22F40E567EA3FC1E7B66168D0426476A2307CA682EC88C06D6E85A5550063031FD68E5BF0B90C64AD1CFF8D7F24C72F297B91F57F498A31CD5FF3FF7FEE3FD4FD93BA838D27284EEAFE77F873C67DFF3D70BC6B72F797FF0315C2CB6E" />
+					<Bitmap Name="Aliases.Orders.OrderForm.Group" Data="61717A697000000001000000361000007801ED577B4C535718DFFEDA62A6D0172D609CF13D1FD369E2B2C46C6E59D4C5986C513398660A3EE66B4E64D1A0A0642841C44DA78BD159410AC8C3FAA03C4AB4C8BAA288E5555E43286DB1D50EFAA4D0077DFC76EE8D2D3105E66282FBC393FCEE39F73BDFF7FDCEF9CE39DFBDE7B3354B43DFA0CB52F29C4330F519DEA45BE4E5593F6905CAD1158CBACB5F73F02AF0D32A8682E2CD8CE2227FE782714566342F30E7BC6D7330DE859AAF3FE6AFF95FC7FF55EF3F9F7B00FAF235288CFB0415C95FA0F75E0A7CEEC1318735A86B84B9290B3A5936B4D26CF45409F0582A80529A0797CD48DBDAED762895CA203F41FBDFE78149BA197C920FB2A23890EC67C150B10220F2918A4D538DF65FA742C57F0759D11C146FE1E1662C0F059B7838BF2E0CE284C5705AF5E8ECEC8448240A7211C44F34ECCA5C146C61E132E1AFF88109E58550D8BBAF06D9520255C17A3CC9E5A2741F9BE88741F43D1B253B7990254D027F031782CD5C28B26346B4A58423F10F19E4A8485A842B1BD828DDCB40CBCF4C98EEAE0BF2E132ABA0E42F42CF150E72BE0DA3D170928DDAE30BA1B9CC46C1362E72492CAA9266C0D4250BB21F8DDF6353A3E1D27AE46E6243F81D138A9313A1BF36133EEFD0733EACED85D0E6BF0F793A17855B3910EEE0A0EB6224948531B03C3C0A49020BC25DE1288B9F822EE1F6E76CFD2F23CDDFE7B143773B1E05B12CE4C7B008FF04687322E136B7F8CDE8DA589302BD703E2487B8B8B99B83BB893C74F3A7E16F591A868C8D683A3B17A571E1345A2F2CC3C093E6E7ECA99791F829B9AD8D8FB27DE128DACA84ECC844E804640FA88AA8AE40E9ABDA8EA745EFA17C3F0765711CD4674C86463007B68E22B8FB55D0DDD947621041A3FEF4123C9565046CFD8DD1F85DBD357898BE0837763020DAC3802E270CFD0DC97E33721C9C3048D6A2933F03770E72683CFA7D3A9E142D80ABAF0EDE212BFA1519A84D8D447572246AD366A1A738161E8739E0836A8CC6EF751AA12EFC92E6BEB58B81E673D360A88C0ED87A0654644F7E85E6B353213DC2A6A1CD9B0753F907F0BA4CB49EADF9149499B3214F9D4C43733D1A36B524E0836A8CC64FF5996B8FA33281AC1F390354AD2F59417C5BA82EB80D3530DE594D621E819A636CD4A593FEEB8B3150BD9AEEA71E831D7CE86F2C41FD8908D4A545A2337B154CF5A7492EF10574C6E277F5D6A2F19779A8D81F0A715C283AB23FC560771E6DEBD414407BED23DC4B61D350901CD457B20CF69684806F87FA167A4B96A3ED0C13F569116839B710C607A9F0DAB5019DB1F8E1754357F20D24074271FBC7104893A7A04FB60D1E672FFA9B8E417176262487D9349ACFCD8241BC12AE9EE13CE5EA93A3B77C25BACE4F40038901057DD561B88DF75E8C9F68397ACAF030750AEE1E0C41E58110B45DF91886A623D08BD7A2F2683844F12C1AEDE7E7C2F2E74678ACC367CCEB34A14FBC0ADD97DE8222230C8D648DD43736C2A111826C507A0C63CE9FD2F0B9F1B8380AD24393F04702894122131DF9F371FFC44C14ED61A370370BC5F15C745C5A0C7B6B62C02FED9C3C4CD218A8497E6C3B1382A6741EFEBAF8215943215983C7B4CABFF2132DB7E5111467A6A39AE47459E224B2DF78C8898D4426C94D59E43B5199F42EB4255118D28BFDB481DAA111417B751ADA7F7B9BE431F22D38C983B525131E4BD30BF3538A8EA7D5E4ACCDC683141634C56BA12ADD00E1DEE910C486A1EDE27238D53924273802BCC30D1FACF244A83299683EC5463319834EBC071EB39CE473E798E76FD8C7B316D98F5EF22F40E567EA3FC1E7B66168D0426476A2307CA682EC88C06D6E85A5550063031FD68E5BF0B90C64AD1CFF8D7F24C72F297B91F57F498A31CD5FF3FF7FEE3FD4FD93BA838D27284EEAFE77F873C67DFF3D70BC6B72F797FF0315C2CB6E" />
+				</NodeBitmaps>
+			</Extenders>
+		</Data>
+		<Children>
+			<Operation Type="{5B065688-A7F9-41DE-BA45-BF23B8116C41}">
+				<Data Comment="Cenário 01: criar pedido com cartão Mastercard" />
+			</Operation>
+			<Operation Type="{66F32D5F-A5DB-420E-9CB4-3DB7CADE2692}">
+				<Data Description="Runs the &quot;Orders&quot; tested application." TestedApp="Orders">
+					<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+						<Parameter Name="Count" DefVarType="3" DefValueType="1" DefValueValue="-1" VarType="3" ValueType="1" ValueValue="-1" />
+						<Parameter Name="IgnoreRunning" DefVarType="11" DefValueType="7" DefValueValue="False" VarType="11" ValueType="7" ValueValue="False" />
+						<Parameter Name="Timeout" DefVarType="3" DefValueType="1" DefValueValue="-1" VarType="3" ValueType="1" ValueValue="-1" />
+					</Parameters>
+				</Data>
+			</Operation>
+			<Operation Type="{94838C49-976F-4128-8B05-4E7C3E9C579D}">
+				<Data VariableType="4" VariableName="Pedidos">
+					<Records FromBegin="True" ToEnd="True" StartRecord="1" StopIndex="1" />
+				</Data>
+				<Children>
+					<Operation Type="{CE294ABA-E13B-4B94-AFC8-FA8F4249123D}">
+						<Data Description="Moves the mouse cursor to the menu item specified and then simulates a single click." Action="Click" MenuType="0" PreferredMenu="MainMenu">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="Item" DefVarType="12" VarType="8" ValueType="6" ValueValue="Orders|New order..." />
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.MainForm;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Selects the %p1 item of the &apos;%n&apos; combo box." Action="ClickItem">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="Item" DefVarType="12" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="Produto">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.ProductNames;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Sets the value of the UpDown control &apos;%n&apos; to %v." Action="wValue" InvokeKind="2">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="wValue" DefVarType="5" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="Quantidade">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.Quantity;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Sets the date %v in the &apos;%n&apos; date/time picker." Action="wDate" InvokeKind="2">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="wDate" DefVarType="8" VarType="8" ValueType="6" ValueValue="15/12/2026" />
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.Date;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Enters the text %p1 in the &apos;%n&apos; text editor." Action="SetText">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="Text" DefVarType="8" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="Cliente">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.Customer;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Enters the text %p1 in the &apos;%n&apos; text editor." Action="SetText">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="Text" DefVarType="8" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="Rua">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.Street;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Enters the text %p1 in the &apos;%n&apos; text editor." Action="SetText">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="Text" DefVarType="8" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="Cidade">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.City;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Enters the text %p1 in the &apos;%n&apos; text editor." Action="SetText">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="Text" DefVarType="8" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="Estado">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.State;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Enters the text %p1 in the &apos;%n&apos; text editor." Action="SetText">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="Text" DefVarType="8" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="CEP">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.Zip;" />
+						</Data>
+					</Operation>
+					<Operation Type="{206B0810-0B42-45AB-90F5-9F8DF0D669D2}">
+						<Data Description="Runs a script routine." TestName="selecionarCartao" Unit="Helpers">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="tipoCartao" DefVarType="12" DefValueType="0" DefValueValue="0" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="Cartao">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Enters the text %p1 in the &apos;%n&apos; text editor." Action="SetText">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="Text" DefVarType="8" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="NumeroCartao">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.CardNo;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Sets the date %v in the &apos;%n&apos; date/time picker." Action="wDate" InvokeKind="2">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="wDate" DefVarType="8" VarType="8" ValueType="6" ValueValue="16/12/2030" />
+							</Parameters>
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.Group.ExpDate;" />
+						</Data>
+					</Operation>
+					<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+						<Data Description="Clicks the &apos;%n&apos; button." Action="ClickButton">
+							<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.OrderForm.ButtonOK;" />
+						</Data>
+					</Operation>
+					<Operation Type="{206B0810-0B42-45AB-90F5-9F8DF0D669D2}">
+						<Data Description="Runs a script routine." TestName="verificarClienteNaLista" Unit="Helpers">
+							<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+								<Parameter Name="nomeCliente" DefVarType="12" DefValueType="0" DefValueValue="0" ParamType="{83D6F80C-4323-4034-92E3-FD2A65D2E6FC}" VariableType="4" VariableName="Pedidos">
+									<ArrayIndexes LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+										<Parameter Name="Column" DefVarType="0" VarType="8" ValueType="6" ValueValue="Cliente">
+											<Values>
+												<Value Type="6" Value="Produto" Text="Produto" />
+												<Value Type="6" Value="Quantidade" Text="Quantidade" />
+												<Value Type="6" Value="Cliente" Text="Cliente" />
+												<Value Type="6" Value="Rua" Text="Rua" />
+												<Value Type="6" Value="Cidade" Text="Cidade" />
+												<Value Type="6" Value="Estado" Text="Estado" />
+												<Value Type="6" Value="CEP" Text="CEP" />
+												<Value Type="6" Value="Cartao" Text="Cartao" />
+												<Value Type="6" Value="NumeroCartao" Text="NumeroCartao" />
+											</Values>
+										</Parameter>
+									</ArrayIndexes>
+								</Parameter>
+							</Parameters>
+						</Data>
+					</Operation>
+				</Children>
+			</Operation>
+			<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+				<Data Description="Closes the &apos;%n&apos; window." Action="Close">
+					<Parameters LangId="{90F89436-9452-4F95-9882-6B5210079F13}">
+						<Parameter Name="WaitTimeout" DefVarType="3" DefValueType="1" DefValueValue="2000" VarType="3" ValueType="1" ValueValue="2000" />
+					</Parameters>
+					<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.MainForm;" />
+				</Data>
+			</Operation>
+			<Operation Type="{575D0372-CCEB-4D0F-AFE8-D2004F108913}">
+				<Data Description="Clicks the &apos;%n&apos; button." Action="ClickButton">
+					<ObjectSyntax LangId="{90F89436-9452-4F95-9882-6B5210079F13}" Code="Aliases.Orders.dlgConfirmation.btnN_o;" />
+				</Data>
+			</Operation>
+		</Children>
+	</TestData>
+	<Variables Version="4" Key="{47DF0015-27F3-4199-BBD3-1375D6AB4C5F}">
+		<Items>
+			<Variable Name="Pedidos" Type="DB Table" Local="False">
+				<DefValue Kind="{CE6E0605-AE4F-45D5-8174-7C99555F214B}">
+					<ConnectionInfo FileName="..\..\dados\pedidos.csv" UseOLEDB="False" Delimiters="," UniteDelimiters="False" HasColumnNames="True" TextQualifier="&quot;" />
+				</DefValue>
+			</Variable>
+		</Items>
+	</Variables>
+	<Parameters Key="{F20FAD6C-8717-4E44-9513-6D612FE21588}" />
+</Root>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{9252F941-DB23-4FCA-AA50-858B33BB4A19}" version="11.40">
+	<children>
+		<child name="TestePedido" key="{4FA3EBA9-805C-4130-8EA5-BB672D09344F}" path="TestePedido.js" />
+		<child name="Helpers" key="{7F3234D5-412F-41B7-9E46-D9520D11C682}" path="Helpers.js" />
+		<child name="TesteDataDriven" key="{D88E3B2D-DFE9-4DE4-9799-DBA508B89CC1}" path="TesteDataDriven.js" />
+	</children>
+</Root>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{24B6FA0B-0143-461A-9758-AEB9E9A9428B}" version="15.0" key="{7411E7CB-ED94-49C8-8244-36EEA49E5CD7}">
+	<children>
+		<child name="PedidosDesktop" key="{EB7BBFEF-2D32-4806-9696-5DDFD992CECF}" path="PedidosDesktop\PedidosDesktop.mds" />
+	</children>
+	<testItems key="{76992C13-00F2-41C2-8A35-B9CD29A12943}">
+		<children>
+			<testItem key="{EB7BBFEF-2D32-4806-9696-5DDFD992CECF}" enabled="True" timeout="0" stopOnError="True" description="" />
+		</children>
+	</testItems>
+	<variables key="{DD550726-3B0A-422A-83CA-D6F1F55C3BE9}" />
+	<analysis key="{3A28B78D-9EC2-46E6-A8B6-BC61686AE2C8}" />
+	<scc key="{00000000-0000-0000-0000-000000000000}" name="">
+		<data />
+	</scc>
+</Root>
